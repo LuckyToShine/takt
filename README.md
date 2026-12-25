@@ -173,6 +173,6 @@ Both files are version 1. Validators reject unknown and missing keys. `frame` is
 
 `npm test` builds synthetic audio and tiny clips, and runs everything end to end. It aims for 10 seconds and prints a warning, not a failure, if a slower machine takes longer.
 
-## License note
+## License
 
-GSAP is an npm dependency under its own license and is copied into each project. The rest is original code.
+GSAP is an npm dependency under its own license and is copied into each project. The rest is original code, released under the [MIT License](LICENSE).
