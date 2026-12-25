@@ -2,6 +2,7 @@
   "name": "takt",
   "version": "1.0.0",
   "description": "Beat-grid & impact-frame auto-cutter and exFAT preflight CLI for HyperFrames",
+  "license": "MIT",
   "type": "module",
   "bin": { "takt": "./bin/takt.mjs" },
   "files": ["bin", "src", "skills", "README.md"],
