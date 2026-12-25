@@ -38,6 +38,17 @@ bash ~/edit/bake-impacts.sh
 
 To type `takt` instead of `node bin/takt.mjs`, run `npm link` once in this folder. The examples below assume you did.
 
+## Install with Nix
+
+With flakes enabled, run takt without cloning, or install it:
+
+```bash
+nix run github:LuckyToShine/takt -- doctor
+nix profile install github:LuckyToShine/takt
+```
+
+The package brings its own Node, Python with numpy, and FFmpeg. `bake-impacts.sh` runs outside it, so you still need `bash` and `ffmpeg` on your `PATH` for that step.
+
 ## Install the agent skill
 
 `skills/takt/SKILL.md` teaches a coding agent to run takt:
